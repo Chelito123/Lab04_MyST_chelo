@@ -1,0 +1,21 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "seed": 0,
+  "config": "H72_sl1.0_tp1.5_lam0.0_k6",
+  "algo": "dqn",
+  "fold": 4,
+  "steps": 130000,
+  "env_kind": "trade",
+  "features_tag": "all",
+  "window": 720,
+  "git": "sin git",
+  "num_timesteps": 130000,
+  "seconds": 163.68522429466248
+}

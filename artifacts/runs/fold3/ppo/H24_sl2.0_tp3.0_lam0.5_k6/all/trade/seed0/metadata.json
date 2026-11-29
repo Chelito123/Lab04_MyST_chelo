@@ -1,0 +1,21 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "seed": 0,
+  "config": "H24_sl2.0_tp3.0_lam0.5_k6",
+  "algo": "ppo",
+  "fold": 3,
+  "steps": 130000,
+  "env_kind": "trade",
+  "features_tag": "all",
+  "window": 720,
+  "git": "sin git",
+  "num_timesteps": 130048,
+  "seconds": 233.84290289878845
+}
