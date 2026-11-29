@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+artifacts/quick/
+_privado/
+Lab04.pdf
+PREGUNTAS_PROFE.md
+*.zip
+!artifacts/runs/**/*.zip
+artifacts/runs/calib*
+docs/superpowers/
+
+.superpowers/
+PREGUNTAS_PROFE_URGENTE.md
