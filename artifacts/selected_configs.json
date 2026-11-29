@@ -1,0 +1,226 @@
+{
+  "1": {
+    "dqn": {
+      "config": "H24_sl2.0_tp3.0_lam0.5_k1",
+      "cfg": {
+        "H": 24,
+        "k_sl": 2.0,
+        "k_tp": 3.0,
+        "lam": 0.5,
+        "k_review": 1
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 130000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 104000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/dqn/H24_sl2.0_tp3.0_lam0.5_k1/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 104000
+        }
+      }
+    },
+    "ppo": {
+      "config": "H72_sl1.0_tp1.5_lam0.0_k1",
+      "cfg": {
+        "H": 72,
+        "k_sl": 1.0,
+        "k_tp": 1.5,
+        "lam": 0.0,
+        "k_review": 1
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 52000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 65000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold1/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 52000
+        }
+      }
+    }
+  },
+  "2": {
+    "dqn": {
+      "config": "H72_sl2.0_tp3.0_lam0.0_k6",
+      "cfg": {
+        "H": 72,
+        "k_sl": 2.0,
+        "k_tp": 3.0,
+        "lam": 0.0,
+        "k_review": 6
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 26000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 130000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/dqn/H72_sl2.0_tp3.0_lam0.0_k6/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 39000
+        }
+      }
+    },
+    "ppo": {
+      "config": "H72_sl1.0_tp1.5_lam0.0_k1",
+      "cfg": {
+        "H": 72,
+        "k_sl": 1.0,
+        "k_tp": 1.5,
+        "lam": 0.0,
+        "k_review": 1
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 78000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 91000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold2/ppo/H72_sl1.0_tp1.5_lam0.0_k1/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 104000
+        }
+      }
+    }
+  },
+  "3": {
+    "dqn": {
+      "config": "H24_sl1.0_tp1.5_lam0.5_k1",
+      "cfg": {
+        "H": 24,
+        "k_sl": 1.0,
+        "k_tp": 1.5,
+        "lam": 0.5,
+        "k_review": 1
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 78000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 130000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/dqn/H24_sl1.0_tp1.5_lam0.5_k1/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 91000
+        }
+      }
+    },
+    "ppo": {
+      "config": "H72_sl2.0_tp3.0_lam0.5_k1",
+      "cfg": {
+        "H": 72,
+        "k_sl": 2.0,
+        "k_tp": 3.0,
+        "lam": 0.5,
+        "k_review": 1
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 117000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 117000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold3/ppo/H72_sl2.0_tp3.0_lam0.5_k1/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 104000
+        }
+      }
+    }
+  },
+  "4": {
+    "dqn": {
+      "config": "H72_sl1.0_tp1.5_lam0.0_k6",
+      "cfg": {
+        "H": 72,
+        "k_sl": 1.0,
+        "k_tp": 1.5,
+        "lam": 0.0,
+        "k_review": 6
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 52000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 117000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/dqn/H72_sl1.0_tp1.5_lam0.0_k6/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 26000
+        }
+      }
+    },
+    "ppo": {
+      "config": "H72_sl1.0_tp1.5_lam0.5_k6",
+      "cfg": {
+        "H": 72,
+        "k_sl": 1.0,
+        "k_tp": 1.5,
+        "lam": 0.5,
+        "k_review": 6
+      },
+      "runs": {
+        "0": {
+          "model_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed0/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed0/monitor.monitor.csv",
+          "best_step": 130000
+        },
+        "1": {
+          "model_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed1/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed1/monitor.monitor.csv",
+          "best_step": 117000
+        },
+        "2": {
+          "model_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed2/best_model.zip",
+          "monitor_path": "artifacts/runs/fold4/ppo/H72_sl1.0_tp1.5_lam0.5_k6/all/trade/seed2/monitor.monitor.csv",
+          "best_step": 117000
+        }
+      }
+    }
+  }
+}
